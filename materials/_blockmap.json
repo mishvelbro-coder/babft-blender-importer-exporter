@@ -1,0 +1,14 @@
+{
+  "comment": "Правила: [подстрока имени блока (без регистра), id материала]. Первое совпадение выигрывает. Свои правила можно добавить в <папка пользователя Blender>/datafiles/babft_materials/_blockmap.json (они проверяются раньше).",
+  "rules": [
+    ["rust", "rusty_metal"],
+    ["titan", "titanium"],
+    ["obsidian", "obsidian"],
+    ["quartz", "quartz"],
+    ["concrete", "concrete"],
+    ["stone", "stone"],
+    ["grass", "grass"],
+    ["wood", "wood"],
+    ["metal", "metal"]
+  ]
+}

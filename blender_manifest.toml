@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "babft_universal_importer"
+version = "1.2.0"
+name = "BABFT Universal Importer"
+tagline = "Импорт .build файлов BABFT с материалами"
+maintainer = "mishvel"
+type = "add-on"
+tags = ["Import-Export"]
+
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Чтение .build файлов и текстур материалов"

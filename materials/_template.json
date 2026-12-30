@@ -1,0 +1,964 @@
+{
+ "nodes": [
+  {
+   "name": "NewGeometry_1",
+   "type": "ShaderNodeNewGeometry",
+   "loc": [
+    -3833.868652,
+    -1046.841431
+   ],
+   "parent": null,
+   "props": {},
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "SeparateXYZ_1",
+   "type": "ShaderNodeSeparateXYZ",
+   "loc": [
+    -2140.558838,
+    -1013.041626
+   ],
+   "parent": null,
+   "props": {},
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "SeparateXYZ_2",
+   "type": "ShaderNodeSeparateXYZ",
+   "loc": [
+    -3575.618408,
+    -1062.570679
+   ],
+   "parent": null,
+   "props": {},
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_1",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -3094.802734,
+    -945.272583
+   ],
+   "parent": null,
+   "props": {
+    "operation": "ABSOLUTE",
+    "use_clamp": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_2",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -3101.099609,
+    -1216.431885
+   ],
+   "parent": null,
+   "props": {
+    "operation": "ABSOLUTE",
+    "use_clamp": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_3",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -3317.583984,
+    -1058.288818
+   ],
+   "parent": null,
+   "props": {
+    "operation": "ABSOLUTE",
+    "use_clamp": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_4",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -2918.696045,
+    -1041.859619
+   ],
+   "parent": null,
+   "props": {
+    "operation": "GREATER_THAN",
+    "use_clamp": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_5",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -2794.328125,
+    -899.801636
+   ],
+   "parent": null,
+   "props": {
+    "operation": "GREATER_THAN",
+    "use_clamp": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_6",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -2572.784912,
+    -878.21106
+   ],
+   "parent": null,
+   "props": {
+    "operation": "MULTIPLY",
+    "use_clamp": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_7",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -2644.143799,
+    -1031.584839
+   ],
+   "parent": null,
+   "props": {
+    "operation": "GREATER_THAN",
+    "use_clamp": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_8",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -2649.336914,
+    -1215.857178
+   ],
+   "parent": null,
+   "props": {
+    "operation": "GREATER_THAN",
+    "use_clamp": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_9",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -2443.631104,
+    -1225.369385
+   ],
+   "parent": null,
+   "props": {
+    "operation": "MULTIPLY",
+    "use_clamp": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_10",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -2443.047363,
+    -1056.61438
+   ],
+   "parent": null,
+   "props": {
+    "operation": "SUBTRACT",
+    "use_clamp": false
+   },
+   "inputs": {
+    "Value": 1.0
+   },
+   "width": 140.0
+  },
+  {
+   "name": "Math_11",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -2198.018311,
+    -1141.24585
+   ],
+   "parent": null,
+   "props": {
+    "operation": "SUBTRACT",
+    "use_clamp": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Mix_1",
+   "type": "ShaderNodeMix",
+   "loc": [
+    -1688.891846,
+    -925.25946
+   ],
+   "parent": null,
+   "props": {
+    "data_type": "FLOAT",
+    "factor_mode": "UNIFORM",
+    "blend_type": "MIX",
+    "clamp_factor": true,
+    "clamp_result": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Mix_2",
+   "type": "ShaderNodeMix",
+   "loc": [
+    -1886.297485,
+    -1104.208496
+   ],
+   "parent": null,
+   "props": {
+    "data_type": "FLOAT",
+    "factor_mode": "UNIFORM",
+    "blend_type": "MIX",
+    "clamp_factor": true,
+    "clamp_result": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_12",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -1514.522705,
+    -963.318848
+   ],
+   "parent": null,
+   "props": {
+    "operation": "MULTIPLY",
+    "use_clamp": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_13",
+   "type": "ShaderNodeMath",
+   "loc": [
+    -1680.3396,
+    -1119.855957
+   ],
+   "parent": null,
+   "props": {
+    "operation": "MULTIPLY",
+    "use_clamp": false
+   },
+   "inputs": {
+    "Value_001": -0.5
+   },
+   "width": 140.0
+  },
+  {
+   "name": "CombineXYZ_1",
+   "type": "ShaderNodeCombineXYZ",
+   "loc": [
+    -1333.493774,
+    -1089.22998
+   ],
+   "parent": null,
+   "props": {},
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "vcol",
+   "type": "ShaderNodeVertexColor",
+   "loc": [
+    -74.957764,
+    -383.814606
+   ],
+   "parent": null,
+   "props": {},
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "bsdf",
+   "type": "ShaderNodeBsdfPrincipled",
+   "loc": [
+    551.906616,
+    -642.040039
+   ],
+   "parent": null,
+   "props": {
+    "distribution": "MULTI_GGX",
+    "subsurface_method": "RANDOM_WALK"
+   },
+   "inputs": {},
+   "width": 240.0
+  },
+  {
+   "name": "out",
+   "type": "ShaderNodeOutputMaterial",
+   "loc": [
+    894.992371,
+    -677.617859
+   ],
+   "parent": null,
+   "props": {
+    "target": "ALL"
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "VectorMath_1",
+   "type": "ShaderNodeVectorMath",
+   "loc": [
+    -1133.67688,
+    -1099.804688
+   ],
+   "parent": null,
+   "props": {
+    "operation": "SCALE"
+   },
+   "inputs": {
+    "Scale": 0.007812
+   },
+   "width": 140.0
+  },
+  {
+   "name": "VectorMath_2",
+   "type": "ShaderNodeVectorMath",
+   "loc": [
+    -629.281067,
+    -823.366821
+   ],
+   "parent": null,
+   "props": {
+    "operation": "SCALE"
+   },
+   "inputs": {
+    "Scale": 0.996094
+   },
+   "width": 140.0
+  },
+  {
+   "name": "VectorMath_3",
+   "type": "ShaderNodeVectorMath",
+   "loc": [
+    -1092.603394,
+    -1315.971924
+   ],
+   "parent": null,
+   "props": {
+    "operation": "FRACTION"
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "VectorMath_4",
+   "type": "ShaderNodeVectorMath",
+   "loc": [
+    -902.018555,
+    -1300.832642
+   ],
+   "parent": null,
+   "props": {
+    "operation": "SCALE"
+   },
+   "inputs": {
+    "Scale": 0.25
+   },
+   "width": 140.0
+  },
+  {
+   "name": "VectorMath_5",
+   "type": "ShaderNodeVectorMath",
+   "loc": [
+    -683.530823,
+    -1215.212036
+   ],
+   "parent": null,
+   "props": {
+    "operation": "ADD"
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Mapping_1",
+   "type": "ShaderNodeMapping",
+   "loc": [
+    -521.924744,
+    -1157.765259
+   ],
+   "parent": null,
+   "props": {
+    "vector_type": "POINT"
+   },
+   "inputs": {
+    "Location": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "Scale": [
+     1.0,
+     -1.0,
+     1.0
+    ]
+   },
+   "width": 140.0
+  },
+  {
+   "name": "tex_albedo",
+   "type": "ShaderNodeTexImage",
+   "loc": [
+    -236.358841,
+    -695.482788
+   ],
+   "parent": null,
+   "props": {
+    "projection": "FLAT",
+    "interpolation": "Linear",
+    "extension": "REPEAT"
+   },
+   "inputs": {},
+   "width": 240.0
+  },
+  {
+   "name": "Math_14",
+   "type": "ShaderNodeMath",
+   "loc": [
+    88.976562,
+    -741.820679
+   ],
+   "parent": null,
+   "props": {
+    "operation": "MULTIPLY_ADD",
+    "use_clamp": true
+   },
+   "inputs": {
+    "Value_001": 1.0,
+    "Value_002": 0.0
+   },
+   "width": 140.0
+  },
+  {
+   "name": "Mix_3",
+   "type": "ShaderNodeMix",
+   "loc": [
+    103.113426,
+    -428.582672
+   ],
+   "parent": null,
+   "props": {
+    "data_type": "RGBA",
+    "factor_mode": "UNIFORM",
+    "blend_type": "MIX",
+    "clamp_factor": true,
+    "clamp_result": false
+   },
+   "inputs": {
+    "A_Color": [
+     0.88388,
+     1.0,
+     0.944169,
+     1.0
+    ]
+   },
+   "width": 140.0
+  },
+  {
+   "name": "Mix_4",
+   "type": "ShaderNodeMix",
+   "loc": [
+    335.403748,
+    -541.179443
+   ],
+   "parent": null,
+   "props": {
+    "data_type": "RGBA",
+    "factor_mode": "UNIFORM",
+    "blend_type": "MULTIPLY",
+    "clamp_factor": true,
+    "clamp_result": false
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "SeparateColor_1",
+   "type": "ShaderNodeSeparateColor",
+   "loc": [
+    194.272293,
+    -1130.841675
+   ],
+   "parent": null,
+   "props": {
+    "mode": "RGB"
+   },
+   "inputs": {},
+   "width": 140.0
+  },
+  {
+   "name": "Math_15",
+   "type": "ShaderNodeMath",
+   "loc": [
+    424.671783,
+    -1081.344604
+   ],
+   "parent": null,
+   "props": {
+    "operation": "MULTIPLY_ADD",
+    "use_clamp": false
+   },
+   "inputs": {
+    "Value_001": 0.911,
+    "Value_002": 0.089
+   },
+   "width": 140.0
+  },
+  {
+   "name": "normal_map",
+   "type": "ShaderNodeNormalMap",
+   "loc": [
+    116.951172,
+    -1339.878662
+   ],
+   "parent": null,
+   "props": {
+    "space": "TANGENT",
+    "uv_map": "",
+    "convention": "OPENGL",
+    "base": "DISPLACED"
+   },
+   "inputs": {
+    "Strength": 2.0
+   },
+   "width": 160.0
+  },
+  {
+   "name": "tex_tile",
+   "type": "ShaderNodeTexImage",
+   "loc": [
+    -944.301453,
+    -844.060059
+   ],
+   "parent": null,
+   "props": {
+    "projection": "FLAT",
+    "interpolation": "Closest",
+    "extension": "REPEAT"
+   },
+   "inputs": {},
+   "width": 240.0
+  },
+  {
+   "name": "Frame_1",
+   "type": "NodeFrame",
+   "loc": [
+    -940.849426,
+    -714.314697
+   ],
+   "parent": null,
+   "props": {
+    "shrink": true,
+    "label_size": 20
+   },
+   "inputs": {}
+  },
+  {
+   "name": "Comment_1",
+   "type": "NodeComment",
+   "loc": [
+    30.0,
+    -30.0
+   ],
+   "parent": "Frame_1",
+   "props": {},
+   "inputs": {},
+   "width": 200.0,
+   "text": "Tailing"
+  },
+  {
+   "name": "tex_normal",
+   "type": "ShaderNodeTexImage",
+   "loc": [
+    -272.03894,
+    -1458.008179
+   ],
+   "parent": null,
+   "props": {
+    "projection": "FLAT",
+    "interpolation": "Linear",
+    "extension": "REPEAT"
+   },
+   "inputs": {},
+   "width": 240.0
+  },
+  {
+   "name": "tex_orm",
+   "type": "ShaderNodeTexImage",
+   "loc": [
+    -173.111176,
+    -1068.94104
+   ],
+   "parent": null,
+   "props": {
+    "projection": "FLAT",
+    "interpolation": "Linear",
+    "extension": "REPEAT"
+   },
+   "inputs": {},
+   "width": 240.0
+  }
+ ],
+ "links": [
+  [
+   "NewGeometry_1",
+   "Position",
+   "SeparateXYZ_1",
+   "Vector"
+  ],
+  [
+   "NewGeometry_1",
+   "Normal",
+   "SeparateXYZ_2",
+   "Vector"
+  ],
+  [
+   "SeparateXYZ_2",
+   "X",
+   "Math_1",
+   "Value"
+  ],
+  [
+   "SeparateXYZ_2",
+   "Y",
+   "Math_2",
+   "Value"
+  ],
+  [
+   "SeparateXYZ_2",
+   "Z",
+   "Math_3",
+   "Value"
+  ],
+  [
+   "Math_1",
+   "Value",
+   "Math_4",
+   "Value"
+  ],
+  [
+   "Math_2",
+   "Value",
+   "Math_4",
+   "Value_001"
+  ],
+  [
+   "Math_1",
+   "Value",
+   "Math_5",
+   "Value"
+  ],
+  [
+   "Math_3",
+   "Value",
+   "Math_5",
+   "Value_001"
+  ],
+  [
+   "Math_4",
+   "Value",
+   "Math_6",
+   "Value"
+  ],
+  [
+   "Math_5",
+   "Value",
+   "Math_6",
+   "Value_001"
+  ],
+  [
+   "Math_2",
+   "Value",
+   "Math_7",
+   "Value"
+  ],
+  [
+   "Math_1",
+   "Value",
+   "Math_7",
+   "Value_001"
+  ],
+  [
+   "Math_2",
+   "Value",
+   "Math_8",
+   "Value"
+  ],
+  [
+   "Math_3",
+   "Value",
+   "Math_8",
+   "Value_001"
+  ],
+  [
+   "Math_7",
+   "Value",
+   "Math_9",
+   "Value"
+  ],
+  [
+   "Math_8",
+   "Value",
+   "Math_9",
+   "Value_001"
+  ],
+  [
+   "Math_6",
+   "Value",
+   "Math_10",
+   "Value_001"
+  ],
+  [
+   "Math_10",
+   "Value",
+   "Math_11",
+   "Value"
+  ],
+  [
+   "Math_9",
+   "Value",
+   "Math_11",
+   "Value_001"
+  ],
+  [
+   "Math_6",
+   "Value",
+   "Mix_1",
+   "Factor_Float"
+  ],
+  [
+   "SeparateXYZ_1",
+   "X",
+   "Mix_1",
+   "A_Float"
+  ],
+  [
+   "SeparateXYZ_1",
+   "Y",
+   "Mix_1",
+   "B_Float"
+  ],
+  [
+   "Math_11",
+   "Value",
+   "Mix_2",
+   "Factor_Float"
+  ],
+  [
+   "SeparateXYZ_1",
+   "Z",
+   "Mix_2",
+   "A_Float"
+  ],
+  [
+   "SeparateXYZ_1",
+   "Y",
+   "Mix_2",
+   "B_Float"
+  ],
+  [
+   "Mix_1",
+   "Result_Float",
+   "Math_12",
+   "Value"
+  ],
+  [
+   "Mix_2",
+   "Result_Float",
+   "Math_13",
+   "Value"
+  ],
+  [
+   "Math_12",
+   "Value",
+   "CombineXYZ_1",
+   "X"
+  ],
+  [
+   "Math_13",
+   "Value",
+   "CombineXYZ_1",
+   "Y"
+  ],
+  [
+   "bsdf",
+   "BSDF",
+   "out",
+   "Surface"
+  ],
+  [
+   "CombineXYZ_1",
+   "Vector",
+   "VectorMath_1",
+   "Vector"
+  ],
+  [
+   "CombineXYZ_1",
+   "Vector",
+   "VectorMath_3",
+   "Vector"
+  ],
+  [
+   "VectorMath_3",
+   "Vector",
+   "VectorMath_4",
+   "Vector"
+  ],
+  [
+   "VectorMath_2",
+   "Vector",
+   "VectorMath_5",
+   "Vector"
+  ],
+  [
+   "VectorMath_4",
+   "Vector",
+   "VectorMath_5",
+   "Vector_001"
+  ],
+  [
+   "VectorMath_5",
+   "Vector",
+   "Mapping_1",
+   "Vector"
+  ],
+  [
+   "Mapping_1",
+   "Vector",
+   "tex_albedo",
+   "Vector"
+  ],
+  [
+   "tex_albedo",
+   "Alpha",
+   "Math_14",
+   "Value"
+  ],
+  [
+   "Math_14",
+   "Value",
+   "Mix_3",
+   "Factor_Float"
+  ],
+  [
+   "tex_albedo",
+   "Color",
+   "Mix_4",
+   "A_Color"
+  ],
+  [
+   "Mix_3",
+   "Result_Color",
+   "Mix_4",
+   "B_Color"
+  ],
+  [
+   "Mix_4",
+   "Result_Color",
+   "bsdf",
+   "Base Color"
+  ],
+  [
+   "SeparateColor_1",
+   "Green",
+   "Math_15",
+   "Value"
+  ],
+  [
+   "Math_15",
+   "Value",
+   "bsdf",
+   "Roughness"
+  ],
+  [
+   "normal_map",
+   "Normal",
+   "bsdf",
+   "Normal"
+  ],
+  [
+   "vcol",
+   "Alpha",
+   "bsdf",
+   "Alpha"
+  ],
+  [
+   "VectorMath_1",
+   "Vector",
+   "tex_tile",
+   "Vector"
+  ],
+  [
+   "tex_tile",
+   "Color",
+   "VectorMath_2",
+   "Vector"
+  ],
+  [
+   "SeparateColor_1",
+   "Red",
+   "bsdf",
+   "Metallic"
+  ],
+  [
+   "vcol",
+   "Color",
+   "Mix_3",
+   "B_Color"
+  ],
+  [
+   "tex_normal",
+   "Color",
+   "normal_map",
+   "Color"
+  ],
+  [
+   "Mapping_1",
+   "Vector",
+   "tex_normal",
+   "Vector"
+  ],
+  [
+   "tex_orm",
+   "Color",
+   "SeparateColor_1",
+   "Color"
+  ],
+  [
+   "Mapping_1",
+   "Vector",
+   "tex_orm",
+   "Vector"
+  ]
+ ]
+}
