@@ -1713,7 +1713,7 @@ def execute_unified_import(filepath, block_limit, import_invisible, use_color, f
 
 class IMPORT_OT_babft_unified(bpy.types.Operator, ImportHelper):
     bl_idname = "import_scene.babft_unified"
-    bl_label = "BABFT Universal Import v1.1"
+    bl_label = "BABFT Universal Import v1.2"
     filename_ext = ".build"
     filter_glob: bpy.props.StringProperty(default="*.build;*.txt;*.hgh", options={'HIDDEN'})
 
@@ -1834,7 +1834,7 @@ class BABFT_OT_load_materials(bpy.types.Operator):
         return {'FINISHED'}
 
 def menu_layout_func(self, context):
-    self.layout.operator(IMPORT_OT_babft_unified.bl_idname, text="BABFT Universal Importer v1.1 (.build)")
+    self.layout.operator(IMPORT_OT_babft_unified.bl_idname, text="BABFT Universal Importer v1.2 (.build)")
     self.layout.operator(BABFT_OT_load_materials.bl_idname, text="BABFT: загрузить материалы")
 
 class VIEW3D_PT_babft(bpy.types.Panel):
