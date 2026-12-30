@@ -5,7 +5,7 @@
 
 | Компонент | Версия | Файлы |
 |---|---|---|
-| Importer | 1.1.0 | `__init__.py`, `babft_materials.py`, `babft_pistons.py`, `blender_manifest.toml`, `materials/` |
+| Importer | 1.2.0 | `__init__.py`, `babft_materials.py`, `babft_pistons.py`, `blender_manifest.toml`, `materials/` |
 | Exporter | 1.2.0 | `babft_export_v1_3_merged.py` |
 
 ## Установка
